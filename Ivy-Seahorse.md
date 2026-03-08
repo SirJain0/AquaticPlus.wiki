@@ -6,17 +6,11 @@
 
 The Ivy Seahorse is a fictitious brown species of seahorse. The organism is covered in green ivy vines and is found in cold water bodies. It is widely recognized and researched for its magical healing properties.
 
-# Sheerable
+# Behavior
 
-Players can sheer the Ivy Seahorse to safely retrieve their own Ivy Berries.
-
-# Poison Self Defense
-
-Hitting the Ivy Seahorse will give the attacker a small dose of poison.
-
-# Proximity Regeneration
-
-Entities that go near the Ivy Seahorse are given a regeneration buff.
+**Sheerable**: Players can sheer the Ivy Seahorse to safely retrieve their own Ivy Berries.<br>
+**Poison Self-Defense**: Hitting the Ivy Seahorse will give the attacker a small dose of poison.<br>
+**Proximity Regeneration**: Entities that go near the Ivy Seahorse are given a regeneration buff.
 
 # Drops
 
