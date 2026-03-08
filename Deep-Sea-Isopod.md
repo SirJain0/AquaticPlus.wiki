@@ -14,6 +14,7 @@ You can also give these friendly giants belly rubs by `Shift + Right-Click`ing t
 
 # Drops
 
+**Isopod Shells**
+
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/b322711d-184d-42b0-9d8c-40878a7cf27b" />
 
-**Isopod Shells**
