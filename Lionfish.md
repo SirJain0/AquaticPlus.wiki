@@ -6,7 +6,7 @@ Lionfish are venomous invasive marine fish found in Minecraft's oceans. They com
 
 # Behavior
 
-**Pack Behavior**: If one lionfish gets provoked, the whole group will attack the attacker. 
+**Pack Behavior**: If one lionfish gets provoked, the whole group will attack the attacker. <br>
 **Natural Aggressiveness**: They are naturally aggressive to players, parrotfish, cod, sardine, and minnow.
 
 # Drops
