@@ -4,9 +4,9 @@
 
 The Gulper Eel, one of the freakiest mobs in Aquatic Plus, is recognizable by its huge jaw and beady, white eyes. It swims around in the cold, deep ocean habitats.
 
-# Revenge
+# Behavior
 
-The Gulper Eel is a neutral entity - it is harmless unless attacked by another entity. 
+**Revenge:** The Gulper Eel is a neutral entity - it is harmless unless attacked by another entity. 
 
 # Drops
 
