@@ -6,7 +6,7 @@ The Frosted Splasher is a mythical, ice-infused fish found in frozen oceans. Its
 
 # Revenge Attack
 
-If provoked, the Frosted Splasher will shoot a frosted snowball projectile, freezing its attacker.
+If provoked, the Frosted Splasher will shoot a frosted ball projectile, freezing its attacker.
 
 # Self-Regeneration 
 
