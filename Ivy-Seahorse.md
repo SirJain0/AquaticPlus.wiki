@@ -24,10 +24,3 @@ Entities that go near the Ivy Seahorse are given a regeneration buff.
 **Antidote Essence** - An opalescent bottled item used to craft antidotes to the mod's status effects
 
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/37b2ccf4-375d-474c-af19-7607b86406a7" />
-
-## Antidotes
-Potions that get rid of the mod's status effects
-
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/7a167131-5ed1-43d0-9a75-8ecb69f470c5" />
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/3df58b3e-fefc-42bf-aa20-83f5c365005f" />
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/4077d749-e233-4ae5-a988-057d79d15abc" />
