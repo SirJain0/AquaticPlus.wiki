@@ -21,4 +21,3 @@ Dumbo Blobs almost immediately explode if out of water.
 **Ghostly Membrane** - Crafts Ghostly Gel block
 
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/b94d1ef6-a70e-4322-bc27-023f067e4255" />
-<img width="128" height="140" alt="image" src="https://github.com/user-attachments/assets/62755edc-49a2-47c4-83cd-133b5a34f39a" />
