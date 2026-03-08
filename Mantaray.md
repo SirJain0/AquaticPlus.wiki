@@ -4,7 +4,7 @@
 
 Mantarays are the world's largest ray, categorized by their long tail and wings. Aquatic Plus adds three new manta ray variants: Dark, Dark Spotted, and Blue. They are highly intelligent and enchant the oceans with their elegant movements. Manta Rays are otherwise docile, but are aggressive to Lanternfish.
 
-# Ridable
+# Behavior
 
-These magical creatures are ridable in Aquatic Plus! Simply equip them with a saddle and hop on.
+**Ridable**: These magical creatures are ridable in Aquatic Plus! Simply equip them with a saddle and hop on.
 
