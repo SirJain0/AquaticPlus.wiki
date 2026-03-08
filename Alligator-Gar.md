@@ -6,6 +6,6 @@ The Alligator Gar, dating back 100 million years, is a prehistoric fish known fo
 
 # Drops
 
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/e3d20ec0-037d-4127-b597-5f976d7a3965" />
-
 **Gar Flesh** - 2 Hunger Bars when consumed 
+
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/e3d20ec0-037d-4127-b597-5f976d7a3965" />
