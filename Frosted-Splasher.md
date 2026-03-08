@@ -17,5 +17,3 @@ The Frosted Splasher has another defense mechanism: natural self-regeneration. I
 **Frost Shards** - An organic, frosty material used to craft frosted balls and the Frosting Spectre.
 
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/bf6de217-2354-4807-8bc7-2542445699ce" />
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/66e17fc1-da62-4eda-a5a6-0398ce41c220" />
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/15ce217f-90fb-4bec-845a-4d995d5d0fb4" />
