@@ -4,17 +4,11 @@
 
 Dumbo Blobs are some of Aquatic Plus's most vibrant creatures. Their jelly-like composition allows them to float around Minecraft's deep oceans. Modeled after the Dumbo Jellyfish, they have four tentacles, two ears, and big, beady eyes. They come in four natural colors - a blue/pink, a yellow/orange, a green, and pink/salmon. 
 
-# Night Vision
+# Behavior
 
-If given a Firework Star, dumbo blobs will grant players a 10-second night-vision buff.
-
-# Ridable
-
-If you mount on a dumbo blob, it will take you to the surface of the water and then self-explode - essentially sacrificing itself for you.
-
-# Land Sensitivity
-
-Dumbo Blobs almost immediately explode if out of water.
+**Night Vision**: If given a Firework Star, dumbo blobs will grant players a 10-second night-vision buff. <br>
+**Ridable**: If you mount on a dumbo blob, it will take you to the surface of the water and then self-explode - essentially sacrificing itself for you.<br>
+**Moisture Sensitivity**: Dumbo Blobs almost immediately explode if out of water.
 
 # Drops
 
