@@ -6,6 +6,6 @@ Long Bonefish are the bigger version of the bonefish. Although still harmless, t
 
 # Drops
 
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/ed6bfa20-202d-4705-9009-f9d5e0d9ade2" />
+**Bones**
 
-**Bone**
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/ed6bfa20-202d-4705-9009-f9d5e0d9ade2" />
