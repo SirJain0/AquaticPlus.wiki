@@ -4,17 +4,11 @@
 
 Jellyfish are invertebrates that have soft, translucent bodies composed mainly of water. Aquatic Plus adds three jellyfish variants: Frost, Pink, and Yellow. They also randomly come in three sizes, adding variety to Minecraft's warm and lukewarm oceans.
 
-# Fleeing Mechanism
+# Behavior 
 
-If Jellyfish are below a certain health, they will swim away from surrounding mobs.
-
-# Sting
-
-Touching a jellyfish will result in a sting (a minor amount of damage). 
-
-# Ridable
-
-Jellyfish are ridable, but cannot be controlled by the player.
+**Fleeing Mechanism**: If Jellyfish are below a certain health, they will swim away from surrounding mobs.<br>
+**Sting**: Touching a jellyfish will result in a sting (a minor amount of damage).<br>
+**Ridable**: Jellyfish are ridable, but cannot be controlled by the player.
 
 # Drops
 
