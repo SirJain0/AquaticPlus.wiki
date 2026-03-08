@@ -4,9 +4,9 @@
 
 Kelp Eel are a fictitious species of eel. Their murky green bodies allows them to easily camoflauge in any water body. Kelp eels are very shy in nature, spawning in small groups and avoiding players. Their cautious nature makes them skittish, swimming away quickly from attackers.
 
-# Tempting
+# Behavior
 
-Players can attempt to connect with and tempt kelp eels by holding a piece of kelp in their hands. The eel will cautiously approach players and follow them around.
+**Tempting**: Players can attempt to connect with and tempt kelp eels by holding a piece of kelp in their hands. The eel will cautiously approach players and follow them around.
 
 # Drops
 
