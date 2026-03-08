@@ -18,13 +18,10 @@ Jellyfish are ridable, but cannot be controlled by the player.
 
 # Drops
 
-**Jelly** - Crafts Bread and Jelly (recovers 2 hunger bars when consumed)
+**Jelly** - Crafts Bread and Jelly (recovers 2 hunger bars when consumed)<br>
+**Ghostly Membrane** - Crafts Ghostly Gel block 
 
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/2f95f0d7-9494-4b50-8c57-bca2920fc733" />
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/0fae2343-8855-4dd5-b247-2445ecdc5452" />
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/e3a8ae68-bca6-40dd-a9f3-f9fc4968737d" />
-
-**Ghostly Membrane** - Crafts Ghostly Gel block 
-
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/b94d1ef6-a70e-4322-bc27-023f067e4255" />
-<img width="128" height="140" alt="image" src="https://github.com/user-attachments/assets/62755edc-49a2-47c4-83cd-133b5a34f39a" />
