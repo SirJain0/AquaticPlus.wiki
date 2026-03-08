@@ -8,6 +8,6 @@ Bonefish are the skeletons of the aquatic world. They are unphased by the world 
 
 # Drops
 
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/2126474d-69b1-48b6-99ee-01575b08a159" />
-
 **Bones**
+
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/2126474d-69b1-48b6-99ee-01575b08a159" />
