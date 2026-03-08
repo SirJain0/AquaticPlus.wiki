@@ -6,11 +6,10 @@ Bluefin Tuna are big and agile schoolfish. With a distinct blue, white, yellow, 
 
 # Drops
 
+**Bluefin Tuna** - 2 hunger bars when consumed<br>
+**Blue Dye**
+
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/e504082a-54d6-428f-b623-45cab0d49ef5" />
-
-**Bluefin Tuna** - 2 hunger bars when consumed
-
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/ed5766a0-7c9c-4cfd-bf90-d80ec0a681c9" />
 
-**Blue Dye**
 
