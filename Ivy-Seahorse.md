@@ -1,8 +1,6 @@
-# Ivy Seahorse
+# About
 
 <img width="360" height="692" alt="image" src="https://github.com/user-attachments/assets/2aa36783-5c0f-4871-9385-0fbe9e502253" />
-
-# About
 
 The Ivy Seahorse is a fictitious brown species of seahorse. The organism is covered in green ivy vines and is found in cold water bodies. It is widely recognized and researched for its magical healing properties.
 
