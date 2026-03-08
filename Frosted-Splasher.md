@@ -4,13 +4,10 @@
 
 The Frosted Splasher is a mythical, ice-infused fish found in frozen oceans. Its reflective ice spikes, porous skin, webbed tail, and mutlicolored eyes make for a striking organism that prowls the cold waters.
 
-# Revenge Attack
+# Behavior
 
-If provoked, the Frosted Splasher will shoot a frosted ball projectile, freezing its attacker.
-
-# Self-Regeneration 
-
-The Frosted Splasher has another defense mechanism: natural self-regeneration. If wounded, it will recover a hit point every 3 seconds.
+**Revenge Attack**: If provoked, the Frosted Splasher will shoot a frosted ball projectile, freezing its attacker. <br>
+**Self-Regeneration**: The Frosted Splasher has another defense mechanism: natural self-regeneration. If wounded, it will recover a hit point every 3 seconds.
 
 # Drops
 
