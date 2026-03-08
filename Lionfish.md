@@ -4,9 +4,10 @@
 
 Lionfish are venomous invasive marine fish found in Minecraft's oceans. They come in two colors - brown and red - and are neutral entities. An attack from a lionfish gives the Sea Bane status effect.
 
-# Pack Behavior
+# Behavior
 
-If one lionfish gets provoked, the whole group will attack the attacker. They also attack parrotfish, cod, sardine, and minnow.
+**Pack Behavior**: If one lionfish gets provoked, the whole group will attack the attacker. 
+**Natural Aggressiveness**: They are naturally aggressive to players, parrotfish, cod, sardine, and minnow.
 
 # Drops
 
