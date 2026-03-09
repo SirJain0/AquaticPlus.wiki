@@ -4,7 +4,7 @@
 
 Sardines are amongst some of the most common fish in the mod. They are extremely common in warm oceans and rivers. Their abundance serves as a good food source for other organisms and players. Sardines are usually found in huge groups, like salmon and cod, and add an extra bit of life to Minecraft's waters. In Aquatic Plus, sardines are either pure gray or gray and blue. 
 
-# Behaviors
+# Behavior
 
 **Speed**: Sardines are incredibly fast. Killing them is tough for most organisms due to their speed.<br>
 **Skittish**: Like most schooling fish, sardines are skittish and will flee danger if needed.
