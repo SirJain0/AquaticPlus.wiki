@@ -15,4 +15,8 @@ The numbing status effect is an effect given to entities that have had an overdo
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/c50c4b47-0989-43d5-8fad-7743d87dec3e" />
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/b43002ea-afb9-4d97-9ea6-f71b4a73894f" />
 
-# 
+# Land Drowning
+
+# Sunfish Grace
+
+# Sea Bane
