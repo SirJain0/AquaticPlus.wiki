@@ -7,14 +7,16 @@
 
 Aquatic Stars are the mod's most iconic long-range weapons. Their ability to harness aquatic magic allows them to travel quickly through land and air, making them an effective weapon for long-range combat in both mediums.
 
+# Usage
+
+Simply right click to throw an aquatic star. They are a one-time use, and cannot be picked up once thrown.
+
+# Effects
+
 Aquatic Stars affect targets in various ways:
 - 4hp damage
 - Water breathing effect removed
 - Weakness effect added
-
-# Usage
-
-Simply right click to throw an aquatic star. They are a one-time use, and cannot be picked up once thrown.
 
 # Variants
 
