@@ -6,7 +6,7 @@ The Ivy Seahorse is a fictitious brown species of seahorse. The organism is cove
 
 # Behavior
 
-**Sheerable**: Players can sheer the Ivy Seahorse to safely retrieve their own Ivy Berries.<br>
+**Sheerable**: Players can sheer the Ivy Seahorse to safely retrieve their own Ivy Berries. Ivy Berries recover 1.5 hunger bars when consumed, and can remove poison. Beware, though, because some of them are capable of giving mild poison if unripe.<br>
 **Poison Self-Defense**: Hitting the Ivy Seahorse will give the attacker a small dose of poison.<br>
 **Proximity Regeneration**: Entities that go near the Ivy Seahorse are given a regeneration buff.
 
