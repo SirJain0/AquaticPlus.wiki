@@ -4,7 +4,7 @@ The Frosting Spectre allows players to harness the cold parts of Minecraft's wat
 
 # Usage
 
-Right-clicking with the Frosting Spectre in hand shoots frosted snowballs. Note: Frosted Snowballs are required as ammo.
+The Frosting Spectre is both a ranged and melee weapon. Right-clicking with the Frosting Spectre in hand shoots frosted snowballs (Note: Frosted Snowballs are required as ammo). You can also directly swing at a target to use it.
 
 # Effects
 
@@ -12,6 +12,10 @@ The Frosted Snowballs affect targets in the following ways:
 - 2hp damage
 - Freezing effect
 - Strong slowness effect
+
+Directly hitting a target with the staff has the following effects:
+- 3hp damage
+- Knocks targets into the air 
 
 # Crafting
 
