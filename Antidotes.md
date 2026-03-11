@@ -19,4 +19,6 @@ The antidote works like a potion. Simply drink the antidote to get rid of the ha
 - **Numbing**: Mortis Venom OR Stonefish Venom
 - **Sea Bane**: Lionfish Spike
 
-Ex. Sea Bane Antidote
+Ex. Sea Bane Antidote: 4 lionfish spikes around antidote essence
+
+<img width="239" height="116" alt="image" src="https://github.com/user-attachments/assets/7fb45751-b3ce-4057-b42c-be9a93f9cf53" />
