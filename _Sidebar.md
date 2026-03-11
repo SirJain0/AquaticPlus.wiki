@@ -1,6 +1,8 @@
-Welcome to the Aquatic Plus wiki!
+**Welcome to the Aquatic Plus wiki!**
 
-Entities
+# Entities
+
+**Common**
 * [Alligator Gar](https://github.com/SirJain0/AquaticPlus/wiki/Alligator-Gar)
 * [Bluefin Tuna](https://github.com/SirJain0/AquaticPlus/wiki/Bluefin-Tuna)
 * [Bonefish](https://github.com/SirJain0/AquaticPlus/wiki/Bonefish)
@@ -37,3 +39,36 @@ Entities
 * [Volan Aurora](https://github.com/SirJain0/AquaticPlus/wiki/Volan-Aurora)
 * [Yeti Crab](https://github.com/SirJain0/AquaticPlus/wiki/Yeti-Crab)
 
+**Bosses**
+* [Phantom Jellyfish](https://github.com/SirJain0/AquaticPlus/wiki/Phantom-Jellyfish)
+
+# Weapons
+
+**Melee**
+* [Aqua Sea Sword](https://github.com/SirJain0/AquaticPlus/wiki/Aqua-Sea-Sword)
+* [Crimson Sea Sword](https://github.com/SirJain0/AquaticPlus/wiki/Crimson-Sea-Sword)
+* [Crab Claw](https://github.com/SirJain0/AquaticPlus/wiki/Crab-Claws)
+* [Gulper Dagger](https://github.com/SirJain0/AquaticPlus/wiki/Gulper-Dagger)
+* [Midnight Pike](https://github.com/SirJain0/AquaticPlus/wiki/Midnight-Pike)
+
+**Ranged**
+* [Aquatic Stars](https://github.com/SirJain0/AquaticPlus/wiki/Aquatic-Stars)
+* [Aqua Sea Trident](https://github.com/SirJain0/AquaticPlus/wiki/Aqua-Sea-Trident)
+* [Crimson Sea Trident](https://github.com/SirJain0/AquaticPlus/wiki/Crimson-Sea-Trident)
+* [Aurora Staff](https://github.com/SirJain0/AquaticPlus/wiki/Aurora-Staff)
+* [Frosting Spectre](https://github.com/SirJain0/AquaticPlus/wiki/Frosting-Spectre)
+* [Spear Of Mortis](https://github.com/SirJain0/AquaticPlus/wiki/Spear-of-Mortis)
+* [Pterois Bow](https://github.com/SirJain0/AquaticPlus/wiki/Pterois-Bow)
+* [Vermillion Gloom Staff](https://github.com/SirJain0/AquaticPlus/wiki/Vermillion-Gloom-Staff)
+
+**Misc**
+* [Viper Shield](https://github.com/SirJain0/AquaticPlus/wiki/Viper-Shield)
+
+# Status Effects
+
+* [Status Effects](https://github.com/SirJain0/AquaticPlus/wiki/Status-Effects)
+* [Antidotes](https://github.com/SirJain0/AquaticPlus/wiki/Antidotes)
+
+# Blocks
+
+* [Ghostly Gel](https://github.com/SirJain0/AquaticPlus/wiki/Ghostly-Gel)
