@@ -1,3 +1,5 @@
+<img width="128" height="140" alt="image" src="https://github.com/user-attachments/assets/5cea1f99-6f12-4001-8df0-0653a56720e2" />
+
 The **Ghostly Gel block** is a block made of a gel-like exterior and a semi-solid interior. 
 
 # Functionality
