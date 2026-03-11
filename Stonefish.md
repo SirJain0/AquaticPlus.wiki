@@ -17,7 +17,7 @@ The Stonefish is a highly camouflaged marine fish that lives in Minecraft's ocea
 
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/9677f5b9-0034-472c-8d13-f4e538d9434a" />
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/9df7d6aa-9324-4408-888e-7acfd25055fa" />
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/299ba74e-85ca-46cb-8b22-fc2e55eaf490" />
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/d5f83f5b-26f3-475b-8e34-31b13534289a" />
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/a52582cf-76e2-4e41-b838-48a6235a1e11" />
 
 
