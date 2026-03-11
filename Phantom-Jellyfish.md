@@ -1,5 +1,4 @@
 ![image (31)](https://github.com/user-attachments/assets/af1a492b-2085-44de-bcea-6b9ea5fcddf5)
-![Jellyfish (1)](https://github.com/user-attachments/assets/be256b14-9b8d-43e1-9aa9-4b5ecba9bd5d)
 
 # About
 
