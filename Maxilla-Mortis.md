@@ -2,7 +2,11 @@
 
 <img width="906" height="361" alt="image" src="https://github.com/user-attachments/assets/f3aab1d6-17da-472e-8bc3-9b98b83cfb72" />
 
-The Maxilla Mortis ("Jaws of Death") is one of the most ferocious fish in the mod. Its agility and aggressiveness for dangerous traveling. The Maxilla Mortis has a potent dislike for all other lifeforms, not just players, and shows that through wide-open jaws with colorful teeth. They can be found in Minecraft's oceans.
+The Maxilla Mortis ("Jaws of Death") is one of the most ferocious fish in the mod. Mortis-infested waters are usually deemed dangerous to travel through, and unequipped players are advised to stay away from them. They are easily recognizable, with their long, dark bodies and glowing blue accents. They have bright blue teeth and a perpetually-hanging jaw, displaying their willingness to pick a fight. They can be found in Minecraft's oceans.
+
+# Behavior
+
+**Highly Aggressive**: The Maxilla Mortis will target any entity around it, from passive fish to players.
 
 # Drops
 
