@@ -12,8 +12,8 @@ The numbing status effect is an effect given to entities that have had an overdo
 
 **Brewing:** Stonefish venom or Maxilla Mortis Venom
 
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/c50c4b47-0989-43d5-8fad-7743d87dec3e" />
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/b43002ea-afb9-4d97-9ea6-f71b4a73894f" />
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/6b09a81d-4aa1-4cf7-b054-6e9f40258286" />
+<img width="128 height="128" alt="image" src="https://github.com/user-attachments/assets/49729ba1-07b5-4398-9d00-fde6f74f1dc5" />
 
 # Land Drowning
 
