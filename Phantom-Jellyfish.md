@@ -4,6 +4,13 @@
 
 The Phantom Jellyfish is an eerie, otherworldly boss that drifts around silently while destroying its surroundings. Once summoned by the player, it uses long-ranged attacks to wreak havoc on surrounding land.
 
+# Summoning
+
+The Phantom Jellyfish cannot be found naturally. It can only be spawned from its spawning item, called the Phantom Jellyfish Summoner. Killing a Vermillion Jelly has a small chance of dropping this summoner.
+
+<img width="130" height="160" alt="image" src="https://github.com/user-attachments/assets/27adbfda-6597-4c15-a71f-228fca61151b" />
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/5c25a619-f2df-4b79-8289-cc1bd0c1559e" />
+
 # Physical Features
 
 The Phantom Jellyfish is inspired by the Lion's Mane Jellyfish, but has many twists to create an intimidating boss. For example, the jellyfish has a translucent bell on top. Through it, players can see a glowing, floating brain slowly spinning in place. The brain pulses faintly with crimson light, which controls its thinking and movement.<br>
