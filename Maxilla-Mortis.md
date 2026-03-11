@@ -14,6 +14,6 @@ The Maxilla Mortis ("Jaws of Death") is one of the most ferocious fish in the mo
 **Maxilla Mortis Tooth** - Crafts Spear of Mortis<br>
 **Mortis Flesh** - Recovers 2.5 hunger bars when eaten
 
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/a95afc29-7822-4146-8676-2d4b30ca28d0" />
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/749ec576-cbdd-4eaa-ad37-8614e1a4fd2c" />
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/a1fa4937-e3de-425c-a99f-85f41f5a7cd1" />
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/248cfd49-4e03-4b0d-89c5-c37a102877c1" />
