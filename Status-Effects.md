@@ -23,7 +23,7 @@ The land drowning status effect tinkers with lungs to reverse air-breathing enti
 
 **Sources**: Coming in contact with an Airleech plant. <br>
 **Effects**: Drowning on land<br>
-**Brewing**: Airleech Pounh
+**Brewing**: Airleech Pouch
 
 [insert image**]
 
