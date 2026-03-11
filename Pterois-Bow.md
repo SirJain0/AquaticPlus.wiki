@@ -8,7 +8,7 @@ Right-click and hold to draw, just like a regular bow. Requires arrows.
 
 # Effects
 
-Regular arrow damage, like regular bows.
+Regular arrow damage, like Vanilla bows.
 
 # Crafting
 
