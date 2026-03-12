@@ -25,7 +25,7 @@ The land drowning status effect tinkers with lungs to reverse air-breathing enti
 **Effects**: Drowning on land<br>
 **Brewing**: Airleech Pouch
 
-[insert image**]
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/c3e5265a-f753-4118-b7ed-63ab9a1c7ec9" />
 
 # Sunfish Grace
 
