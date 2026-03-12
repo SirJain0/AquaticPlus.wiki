@@ -9,6 +9,8 @@ An entity that comes into contact with the Airleech plant gets severe Land Drown
 
 # Drops 
 
-Airleech Pouch - brewing ingredient
+**Airleech Pouch**
+- Throwable: Targets get very mild Land Drowning Effect
+- Brewable: Ingredient for brewing Land Drowning potions
 
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/ff604094-d12b-4257-a228-c7d015404ed4" />
