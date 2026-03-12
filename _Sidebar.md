@@ -72,4 +72,4 @@
 # Blocks
 
 * [Ghostly Gel](https://github.com/SirJain0/AquaticPlus/wiki/Ghostly-Gel)
-* [Airleech](https://github.com/SirJain0/AquaticPlus/wiki/Airleech)
+* [Airleech Plant](https://github.com/SirJain0/AquaticPlus/wiki/Airleech Plant)
