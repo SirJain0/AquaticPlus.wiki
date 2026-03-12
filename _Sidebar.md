@@ -61,8 +61,10 @@
 * [Pterois Bow](https://github.com/SirJain0/AquaticPlus/wiki/Pterois-Bow)
 * [Vermillion Gloom Staff](https://github.com/SirJain0/AquaticPlus/wiki/Vermillion-Gloom-Staff)
 
-**Misc**
+**Misc/Tools**
 * [Viper Shield](https://github.com/SirJain0/AquaticPlus/wiki/Viper-Shield)
+* [Stonifier](https://github.com/SirJain0/AquaticPlus/wiki/Stonifier)
+* [Destonifier](https://github.com/SirJain0/AquaticPlus/wiki/Destonifier)
 
 # Status Effects
 
