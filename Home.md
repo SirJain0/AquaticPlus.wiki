@@ -1,6 +1,6 @@
 # Aquatic Plus
 
-<img width="800" height="300" alt="AquaticPlus-ThinBanner" src="https://github.com/user-attachments/assets/f3873680-d18f-4eb0-a258-044cf7732b87" />
+<img width="800" height="300" alt="AquaticPlus-SmallBanner" src="https://github.com/user-attachments/assets/90785f4f-8def-4f7b-af79-e4923cb0c7cd" />
 
 Aquatic Plus is a vanilla-friendly mod for Minecraft (Fabric 1.20.1) that expands the diversity of life within the game’s oceans and rivers. By introducing a wide variety of aquatic creatures, from real-world fish to imaginative fantasy organisms, the mod enriches underwater environments and makes ocean ecosystems feel more alive.
 
