@@ -12,12 +12,14 @@ The mod’s purpose is to enrich Minecraft’s oceans through its wide variety o
 
 # Content Overview
 
+<img width="1300" height="800" alt="AquaticPlus-BigBanner" src="https://github.com/user-attachments/assets/679c1dec-d7fa-4a47-b6d3-a4421a2a2837" />
+
 Aquatic Plus introduces over 30 new creatures, both real and fantastical, to enrich Minecraft’s oceans. These include a mix of ambient wildlife, hostile predators, and rideable entities. Although these entities serve an aesthetic purpose, they are designed with player and environmental functionality in mind. For example, parrotfish (coral reef cleansers) eat dead coral and stone to leave room for new coral to grow. Volan Aurorae fight alongside players against Guardians, and Pink Sunfish provide a beneficial status effect when players are in close proximity to it.
 
 To emphasize the importance of functionality, Aquatic Plus adds new food, engaging loot, and new status effects. Lots of entities provide a food supply for players like Vanilla cod and salmon - for example, minnow, sardines, and tuna. Other mobs drop items that can craft combat-related loot; Lionfish spikes can be used to craft a new bow, viperfish teeth can craft a new shield, and seahorse spikes can craft swords and tridents. Aquatic Plus's combat items were also designed with functionality in mind. Many weapons have more than one attack, harness harmful status effects, or blend melee and ranged combat. The mod adds new status effects that blend in with Vanilla Minecraft, from undead poison to land suffocation. Each effect seamlessly blends with the mod's content and makes water exploration more interesting. 
 
 # All In All...
 
-It started with private, blooming affinity for aquatic biodiversity, coupled with the passion of preserving Earth's natural beauty. Aquatic Plus is a Minecraft mod, but more importantly, a reflection of these ardors.
+It started with a keen interest in aquatic biodiversity, coupled with the passion of preserving Earth's natural beauty. Aquatic Plus is a Minecraft mod, but more importantly, a faint reflection of the beauty of our natural world.
 
 Now, it's yours to discover.
