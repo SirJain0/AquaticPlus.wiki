@@ -18,6 +18,6 @@ To emphasize the importance of functionality, Aquatic Plus adds new food, engagi
 
 # All In All...
 
-It started with private, blooming affinity for aquatic biodiversity, coupled with the passion of preserving Earth's natural beauty. Aquatic Plus is a Minecraft mod, but more importantly, a reflection of this.
+It started with private, blooming affinity for aquatic biodiversity, coupled with the passion of preserving Earth's natural beauty. Aquatic Plus is a Minecraft mod, but more importantly, a reflection of these ardors.
 
 Now, it's yours to discover.
