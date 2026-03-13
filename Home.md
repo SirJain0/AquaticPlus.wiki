@@ -8,7 +8,7 @@ Rather than focusing on a single type of creature, Aquatic Plus aims to create a
 
 # Content Overview
 
-<img width="800" height="492" alt="AquaticPlus-BigBanner" src="https://github.com/user-attachments/assets/cba8b273-9f83-4bb2-996f-113f3652042b" />
+<img width="800" height="492" alt="AquaticPlus-BigBanner" src="https://github.com/user-attachments/assets/707b0a5f-57e7-4eac-800b-061fec8b738d" />
 
 Aquatic Plus introduces over 30 new creatures, both real and fantastical, to enrich Minecraft’s oceans. These include a mix of ambient wildlife, hostile predators, and rideable entities. Although these entities serve an aesthetic purpose, they are designed with player and environmental functionality in mind. For example, parrotfish (coral reef cleansers) eat dead coral and stone to leave room for new coral to grow. Volan Aurorae fight alongside players against Guardians, and Pink Sunfish provide a beneficial status effect when players are in close proximity to it.
 
@@ -16,7 +16,7 @@ To emphasize the importance of functionality, Aquatic Plus adds new food, engagi
 
 # Purpose and Motivation
 
-<img width="890" height="381" alt="image" src="https://github.com/user-attachments/assets/3325df77-a0d8-4e2b-aa2a-5e125fd21a32" />
+<img width="800" height="492" alt="image" src="https://github.com/user-attachments/assets/3325df77-a0d8-4e2b-aa2a-5e125fd21a32" />
 
 Aquatic Plus was born from a deep love of marine biology and a fascination with biodiversity in real-world waterbodies. I started developing the mod three years ago, and finally closed the book it in early 2026. Three years ago, I obsessed over real marine life, digging through articles and watching YouTube videos, soaking in the beauty of our world. Naturally, I used that energy to write a 35-page plan that would later materialize into Aquatic Plus. Overall, this mod is a reflection of my passion for our natural marine world's beauty (and, how important it is to conserve it).
 
