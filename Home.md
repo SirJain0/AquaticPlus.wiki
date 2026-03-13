@@ -8,7 +8,7 @@ Rather than focusing on a single type of creature, Aquatic Plus aims to create a
 
 # Content Overview
 
-<img width="800" height="492" alt="AquaticPlus-BigBanner" src="https://github.com/user-attachments/assets/707b0a5f-57e7-4eac-800b-061fec8b738d" />
+<img width="800" height="492" alt="AquaticPlus-BigBanner" src="https://github.com/user-attachments/assets/5365d0f0-5ca2-4ecc-a622-1d0f973828fc" />
 
 Aquatic Plus introduces over 30 new creatures, both real and fantastical, to enrich Minecraft’s oceans. These include a mix of ambient wildlife, hostile predators, and rideable entities. Although these entities serve an aesthetic purpose, they are designed with player and environmental functionality in mind. For example, parrotfish (coral reef cleansers) eat dead coral and stone to leave room for new coral to grow. Volan Aurorae fight alongside players against Guardians, and Pink Sunfish provide a beneficial status effect when players are in close proximity to it.
 
