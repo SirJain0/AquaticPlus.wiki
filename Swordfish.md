@@ -8,5 +8,6 @@ The Swordfish is a large, fast-swimming ocean fish known for its long, flat bill
 
 **Neutral**: Swordfish are not aggressive by default, but will attack back if provoked.<br>
 **Ridable**: Swordfish are ridable in Aquatic Plus! Simply put on a saddle and mount.
+**Jelly**: Swordfish love Jelly! You can tempt the fish by holding one of three jelly types to get it to follow you.
 
 
