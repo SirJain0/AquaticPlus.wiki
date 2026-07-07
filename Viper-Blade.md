@@ -1,4 +1,4 @@
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/71d58ead-42a2-48fd-a607-987e5ab44ef6" />
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/52069f65-c856-495f-a456-8ae24f487d84" />
 
 The Viper Dagger is a melee weapon crafted from the viperfish's teeth. 
 
