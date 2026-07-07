@@ -49,6 +49,7 @@
 * [Crimson Sea Sword](https://github.com/SirJain0/AquaticPlus/wiki/Crimson-Sea-Sword)
 * [Crab Claw](https://github.com/SirJain0/AquaticPlus/wiki/Crab-Claws)
 * [Gulper Dagger](https://github.com/SirJain0/AquaticPlus/wiki/Gulper-Dagger)
+* [Viper Blade](https://github.com/SirJain0/AquaticPlus/wiki/Viper-Blade)
 * [Midnight Pike](https://github.com/SirJain0/AquaticPlus/wiki/Midnight-Pike)
 
 **Ranged**
@@ -61,8 +62,7 @@
 * [Pterois Bow](https://github.com/SirJain0/AquaticPlus/wiki/Pterois-Bow)
 * [Vermillion Gloom Staff](https://github.com/SirJain0/AquaticPlus/wiki/Vermillion-Gloom-Staff)
 
-**Misc/Tools**
-* [Viper Shield](https://github.com/SirJain0/AquaticPlus/wiki/Viper-Shield)
+**Misc. Tools**
 * [Stonifier](https://github.com/SirJain0/AquaticPlus/wiki/Stonifier)
 * [Destonifier](https://github.com/SirJain0/AquaticPlus/wiki/Destonifier)
 
